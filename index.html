@@ -1,0 +1,270 @@
+-<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>hmz SW</title>
+    <style>
+        html{
+            scroll-behavior: smooth;
+        }
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: tahoma;
+        }
+        body{
+            background-image:linear-gradient(#003 , #222831) ;
+        }
+         header{
+            display: flex;
+            justify-content: space-between;
+            align-items:  center;
+            max-width: 1200px;
+            margin: 2rem auto
+        }
+        ul{
+           width: 50%;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            font-size: 20px;
+           margin-top: 20px;
+        }
+        a{
+            color: white;
+            text-decoration: none;
+            justify-content: space-evenly;
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+            font-style: italic;            
+            transition: 0.3s;
+        }
+        .hover:hover{
+            color: aqua;
+            letter-spacing: 3;
+            font-weight: bold;
+        }
+        
+        .hmz{
+            color: white;
+            width: 120px;
+            
+            font-style: italic;
+            font-size: 40px;
+            margin-top: 20px;
+        }
+        .hmz::first-line{
+            font-size: 60px;
+            text-transform: uppercase;
+        }
+       
+        section{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 5rem auto;
+            max-width: 1200px;
+            
+        }
+        .img1{
+            margin-top: -250px;
+            width: 300px;
+            margin-left: 950px;
+            
+        }
+        .hamza{
+            color: white;
+            font-style: italic;
+            font-size: 50px;
+        }
+        .sit{
+            color: cyan;
+            font-style: italic;
+            font-size: 50px;
+        }
+        p{
+            font-size: 20px;
+            color: white;
+        }
+        nav{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 12rem auto;
+            max-width: 1200px;    
+            
+        }
+        .contain2{
+            display: flex;
+            flex-direction: column;
+            
+        }
+        h3{
+           color: cyan;
+            font-style: italic;
+            font-size: 40px;  
+            margin-left: 100px;
+        }
+        .achiv{
+            font-size: 20px;
+            color: white;
+            margin-left: 100px;
+        }
+       .img2{
+            width: 1000;
+            height: 300px;
+            margin-left: 100px;
+       }
+       .contactme{
+            display: flex;
+            justify-content: center;
+            align-items: center; 
+            margin-bottom: 50px;
+       }
+       .contac{
+            color: cyan;
+            font-style: italic;
+            font-size: 60px;  
+       }
+       .me{
+            color: white;
+            font-style: italic;
+            font-size: 60px;  
+       }
+        .con{
+        display:flex;
+        justify-content: space-between;
+        align-items: center;}
+       .face {
+           height: 100px;
+            width: 100px;
+            border-radius: 20px;
+            transition: 0.3s;
+       }
+       .face:hover{
+        transform: scale(1.09);
+       }
+       .insta{
+            height: 100px;
+            width: 100px;
+            transition: 0.3s;
+       }
+       .insta:hover{
+        transform: scale(1.09);
+       }
+       footer{
+        font-size:15px;
+        text-align: center;
+        color: white;
+        padding: 2rem;
+       }
+       @media (max-width:1023px){
+        header{
+            margin-left: 1.5rem;
+            margin-right: 1.5rem;
+
+        }
+        ul{
+            width:70%;
+            font-size:2rem
+        }
+        .contain3{
+           margin-left:5rem;
+           margin-right:5rem; 
+        }
+       
+        .img1{
+            width: 900px;
+            margin-left: 70px;
+            margin-top:-100px;
+            height:900px
+        }
+        .hmz{
+            font-size: 3rem;
+        }
+        .hmz::first-line{
+            font-size: 70px;
+        }
+        .hamza{
+            font-size: 70px;
+        }
+        .sit{
+            font-size: 70px;
+        }
+        p{
+            align-items: center;
+            font-size: 30px;
+        }
+        nav{
+            display:flex;
+            flex-direction:column-reverse;
+            margin:0rem auto;
+            gap:90px
+        }
+        .achiv{
+            font-size: 30px;
+        }
+        h3{
+            font-size:70px
+        }
+        .img2{
+            margin-left:0px;
+            width:800px;
+            height:500px
+        }
+        .contain2{
+            gap:90px
+        }
+       }
+        
+       
+    </style>
+</head>
+<body>
+   <header class="countain">
+     <h1 class="hmz">hmz 28_dz</h1>
+    <ul>
+        
+       <li><a class="hover " href="#aboutme">About Me</a></li> 
+       <li><a class="hover" href="#MyAchivments">My Achivments</a></li>
+       <li><a  class="hover" href="#contact">contact</a></li>
+    </ul>
+   </header>
+   <hr>
+    <section  id="aboutme">
+      <div class="hero" >
+        <div class="contain3">
+        <h1 class="hamza">I'M HAMZA</h1>
+        <h2 class="sit">Softwars Engineer</h2>
+        <p>Hey i'm Hamza! <br>
+            I'm a 16 years old from Algeria who's all about two things: <strong >coding websites</strong> and <strong >calisthenics</strong>.<br>
+            I love building cool web projects and pushing my limits in bodyweight training.<br>
+            Always lerning ,always improving,that's my vibe!
+        </p>
+        </div>
+        <img class="img1" src="file_000000008e8c61f9932da4619d5bb53f.png" alt="">
+      </div>
+    </section>
+    <nav  id="MyAchivments">
+        <img class="img2" src="file_000000006a0c61f989679aba44288072.png" alt="">
+       <div class="countain2">
+        <h3>My Achivments</h3>
+        <p class="achiv">Into calisthenics, I've reached milestones like the <strong>Muscle Up </strong>and
+             <strong>Handstand</strong>-moves that show my passion 
+             and strength.At the same time, I'm leveling up in web development, building 
+             creative and modern digital solutions.
+        </p>
+        </div>
+    </nav>
+    <div class="contactme" id="contact">
+        <div class="con">
+         <h1 class="contac">contact</h1>
+         <h2 class="me">me</h2>
+         </div>
+         <a  href="https://www.instagram.com/hmz_28dz"target="_blank"><img class="insta" src="file_00000000c8a86230b0c5c84d8d74f696.png" alt=""></a>
+         <a  href="https://www.facebook.com/alm.tsm.hmzt"target="_blank"><img class="face" src="file_000000000afc61f8add3fa56494cf24e.png" alt=""></a>
+        </div>
+
+    <footer>build by hamza </footer>
+</body>
+</html>
